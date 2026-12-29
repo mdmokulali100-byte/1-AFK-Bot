@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
-    "port": 27586,
+    "ip": "BANGLAWORLD.aternos.me:44595",
+    "port": 44595,
     "version": "",
     "try-creative": false
   },
